@@ -1,0 +1,13 @@
+{
+  "renderedCases": 38,
+  "kinds": [
+    "auth-application",
+    "header-serialization",
+    "json-request",
+    "json-response",
+    "multipart-request",
+    "pagination",
+    "path-serialization",
+    "query-serialization"
+  ]
+}
